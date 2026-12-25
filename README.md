@@ -32,7 +32,9 @@ I study nonlinear recurrences and asymptotic analysis, and share projects on AI-
 
 <!-- PROJECTS:START -->
 
-正在生成公开项目列表。
+| 项目 | 简介 |
+| --- | --- |
+| **[agent-math-research](https://github.com/YCC366/agent-math-research)** | A human-guided workflow for mathematical research with Codex, with research logs, proof review, and a published-paper case study. |
 
 <!-- PROJECTS:END -->
 
